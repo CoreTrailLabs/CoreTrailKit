@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Product manual
+    url: https://coretrailkit.com/docs
+    about: Installation, accounts, plans and watch behavior.
+  - name: Private support or security report
+    url: mailto:info@coretrailkit.com
+    about: Do not disclose security details or private data in a public issue.

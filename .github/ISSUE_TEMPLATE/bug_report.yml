@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible problem in the CTK desktop app.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Remove credentials, private repository names/paths, personal data and sensitive logs. For private reports, email info@coretrailkit.com."
+  - type: input
+    id: version
+    attributes:
+      label: CTK version
+      placeholder: The version shown in About
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: macOS version and hardware
+      placeholder: "For example: macOS version, Apple Silicon model"
+    validations:
+      required: true
+  - type: dropdown
+    id: connector
+    attributes:
+      label: Affected workflow
+      options:
+        - Already running
+        - Docker
+        - Start with Toolkit
+        - Kubernetes
+        - Sign-in or account
+        - Update or installation
+        - Relational
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Prefer a minimal public example. Do not upload a private project.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include only sanitized output or screenshots if useful.
+    validations:
+      required: true
